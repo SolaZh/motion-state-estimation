@@ -1,0 +1,9 @@
+{
+  "new_solver_calls_this_run": 450,
+  "new_unique_solver_calls": 450,
+  "reused_huber": 250,
+  "reused_gaussian_quadratic": 50,
+  "total_rows": 750,
+  "failure_count": 0,
+  "note": "Reuse verified by regenerated corruption metadata and frozen configuration; original full arrays and historical source hashes were not archived."
+}

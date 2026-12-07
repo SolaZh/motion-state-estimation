@@ -1,0 +1,28 @@
+{
+  "conditions": [
+    "gaussian",
+    "isolated_mixed_r0.10_m5",
+    "contiguous_mixed_r0.10_m5",
+    "isolated_same_r0.10_m5",
+    "contiguous_same_r0.10_m5"
+  ],
+  "test_trials": 50,
+  "lambda_obs": {
+    "quadratic": 1.0,
+    "l1": 1.0,
+    "huber": 1.0
+  },
+  "huber_kappa": 0.25,
+  "bootstrap_resamples": 2000,
+  "bootstrap_seed": 81000,
+  "reuse": "250 formal Huber and 50 Gaussian quadratic reference",
+  "solver_settings": {
+    "solver": "OSQP",
+    "solver_eps_abs": 1e-08,
+    "solver_eps_rel": 1e-08,
+    "solver_max_iter": 200000
+  },
+  "warm_start": false,
+  "polishing": true,
+  "limitation": "Historical inputs are regenerated from saved seeds and metadata; original full data arrays and source hashes were not archived."
+}

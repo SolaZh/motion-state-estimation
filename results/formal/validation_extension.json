@@ -1,0 +1,39 @@
+{
+  "additional_huber_kappa_candidates": [
+    0.25,
+    0.1
+  ],
+  "additional_quadratic_lambda_candidates": [
+    0.03,
+    0.01
+  ],
+  "huber_lambda_candidates_held_at_initial_grid": [
+    0.1,
+    0.3,
+    1.0,
+    3.0,
+    10.0
+  ],
+  "initial_selected": {
+    "huber": {
+      "at_initial_grid_boundary": true,
+      "kappa": 0.5,
+      "lambda_obs": 1.0,
+      "validation_score": 0.03242632548105566
+    },
+    "l1": {
+      "at_initial_grid_boundary": false,
+      "kappa": null,
+      "lambda_obs": 0.3,
+      "validation_score": 0.03207535378108643
+    },
+    "quadratic": {
+      "at_initial_grid_boundary": true,
+      "kappa": null,
+      "lambda_obs": 0.1,
+      "validation_score": 0.044577670108012654
+    }
+  },
+  "test_data_inspected": false,
+  "trigger": "initial optimum on lower grid boundary"
+}

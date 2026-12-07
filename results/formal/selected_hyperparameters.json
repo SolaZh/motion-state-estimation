@@ -1,0 +1,47 @@
+{
+  "initial_grid_selected": {
+    "huber": {
+      "at_initial_grid_boundary": true,
+      "kappa": 0.5,
+      "lambda_obs": 1.0,
+      "validation_score": 0.03242632548105566
+    },
+    "l1": {
+      "at_initial_grid_boundary": false,
+      "kappa": null,
+      "lambda_obs": 0.3,
+      "validation_score": 0.03207535378108643
+    },
+    "quadratic": {
+      "at_initial_grid_boundary": true,
+      "kappa": null,
+      "lambda_obs": 0.1,
+      "validation_score": 0.044577670108012654
+    }
+  },
+  "quadratic_gaussian_reference_lambda": 1.0,
+  "selected": {
+    "huber": {
+      "at_initial_grid_boundary": false,
+      "kappa": 0.25,
+      "lambda_obs": 1.0,
+      "validation_score": 0.031908517432860335
+    },
+    "l1": {
+      "at_initial_grid_boundary": false,
+      "kappa": null,
+      "lambda_obs": 0.3,
+      "validation_score": 0.03207535378108643
+    },
+    "quadratic": {
+      "at_initial_grid_boundary": false,
+      "kappa": null,
+      "lambda_obs": 0.1,
+      "validation_score": 0.044577670108012654
+    }
+  },
+  "selection_criterion": "minimum equally weighted mean velocity RMSE across the five validation scenarios",
+  "test_data_inspected_during_selection": false,
+  "tie_breaking": "within 1e-12, choose smaller lambda and then smaller kappa",
+  "validation_extension_applied": true
+}

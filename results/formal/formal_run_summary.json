@@ -1,0 +1,16 @@
+{
+  "completed_formal_trials": 50,
+  "completed_unique_formal_conditions": 19,
+  "formal_failures": 0,
+  "formal_solver_calls": 2850,
+  "gaussian_reference_rows": 50,
+  "gaussian_reference_solver_calls": 50,
+  "position_prior_solver_calls": 12,
+  "representative_decomposition_solver_calls": 3,
+  "representative_trial_id": "test_017",
+  "smoke_solver_calls": 15,
+  "timing_warmup_solver_calls": 3,
+  "total_solver_calls": 7633,
+  "validation_failures": 0,
+  "validation_solver_calls": 4700
+}

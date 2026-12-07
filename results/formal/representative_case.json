@@ -1,0 +1,7 @@
+{
+  "condition_id": "contiguous_same_r0.10_m5",
+  "quadratic_condition_median_relative_displacement_rmse_m": 0.6858586812447679,
+  "selected_quadratic_relative_displacement_rmse_m": 0.688926475537451,
+  "selection_rule": "trial whose quadratic relative-displacement RMSE is closest to the condition median; ties use the lowest trial index",
+  "trial_id": "test_017"
+}
