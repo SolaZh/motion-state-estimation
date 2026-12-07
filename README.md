@@ -37,7 +37,7 @@ Reproduce the formal workflow stage by stage:
     python main.py formal-test
     python main.py formal-plots
 
-The Phase 2 implementation uses NumPy, SciPy, CVXPY, Matplotlib, Pandas,
+The implementation uses NumPy, SciPy, CVXPY, Matplotlib, Pandas,
 and pytest as declared in `requirements.txt`. The preliminary estimators use
 OSQP through CVXPY; the configured environment also exposes CLARABEL, SCS,
 SCIPY, and HIGHS. The formal timing protocol uses one warm-up per loss,
