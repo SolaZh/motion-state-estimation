@@ -2,17 +2,16 @@
 
 This repository contains the ECE1505 final-project source code and reproducible numerical results for comparing convex loss functions in motion state estimation.
 
-## Current status
+## Contents
 
-Phase 1 theory, the Phase 2 preliminary implementation, and the Phase 3A formal
-numerical experiments are complete. The workspace now contains the shared
-estimators, independent mathematical checks, preserved preliminary outputs,
-20 validation trials, and 50 paired formal test trials across 19 unique
-conditions.
+This repository includes:
 
-The preliminary outputs use one trajectory and one random seed. They are
-demonstration results, not formal Monte Carlo conclusions. Formal outputs are
-stored separately under `results/formal/`.
+- shared motion-state simulation and estimation code;
+- metric, experiment, statistical-analysis, and validation modules;
+- mathematical and numerical verification tests;
+- preliminary and formal numerical results under `results/`;
+- experiment configurations, seed manifests, summaries, and comparison tables;
+- an optional helper for generating loss-function figures.
 
 ## Environment setup
 
