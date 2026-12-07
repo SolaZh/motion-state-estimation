@@ -40,6 +40,10 @@ figures/*
 /figures/*
 !/figures/
 !/figures/generate_loss_functions.py
+!/figures/preliminary/
+!/figures/preliminary/**
+!/figures/formal/
+!/figures/formal/**
 /*.pdf
 /*.docx
 /*.png
